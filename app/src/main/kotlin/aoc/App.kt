@@ -5,7 +5,7 @@ package aoc
 
 
 suspend fun main() {
-    val (part1, part2) = aoc.day1.solve()
+    val (part1, part2) = aoc.day2.solve()
     println("part1=$part1")
     println("part2=$part2")
 }
